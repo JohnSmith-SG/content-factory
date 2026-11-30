@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-30",
   "priority": "normal",
   "source": {
     "title": "Director Sentiment Survey 2026 (Institute of Directors New Zealand + ASB) + статья IoD «Directors look to growth as concerns over NZ's economic direction rise» (20.11.2026)",

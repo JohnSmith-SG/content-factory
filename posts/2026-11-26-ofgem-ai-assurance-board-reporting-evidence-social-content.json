@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-26",
   "priority": "normal",
   "source": {
     "title": "AI Assurance Consultation (Ofgem, Emerging Technologies team, 18 November 2026)",

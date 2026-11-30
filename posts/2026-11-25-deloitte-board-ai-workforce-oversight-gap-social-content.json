@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-25",
   "priority": "normal",
   "source": {
     "title": "Board governance of human capital in the age of AI (Deloitte Insights; Anna Marks, Lara Abrash, Prof. Dr. Arno Probst; Deloitte Global Boardroom Program) + пресс-релиз «As AI reshapes the workforce, boards face a governance challenge, says Deloitte Global Survey», 10.11.2026",

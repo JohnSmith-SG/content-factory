@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-27",
   "priority": "normal",
   "source": {
     "title": "Rosen v. Pichai (Alphabet Inc. stockholder derivative complaint), U.S. District Court for the Northern District of Illinois, No. 1:26-cv-13499, подан 30.10.2026 + Alphabet Inc. DEF 14A 2025 и 2026 (позиция совета против предложения «Report on AI Data Usage Oversight»)",

@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-23",
   "priority": "normal",
   "source": {
     "title": "APAC Governance Outlook 2027: Cyber at the Core, AI in Motion (Diligent Institute, 17 November 2026) + пресс-релиз «Cybersecurity Tops the Asia-Pacific Board Agenda for 2027, While Only 15% of Leaders are Very Confident in Risk Oversight» (Sydney, 17.11.2026)",

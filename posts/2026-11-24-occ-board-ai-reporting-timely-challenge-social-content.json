@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-11-24",
   "priority": "normal",
   "source": {
     "title": "OCC Supervisory Framework on Bank Use of Super Intelligence (Office of the Comptroller of the Currency, November 2026) + OCC Bulletin 2026-54 «Super Intelligence: Supervisory Framework», 04.11.2026",
