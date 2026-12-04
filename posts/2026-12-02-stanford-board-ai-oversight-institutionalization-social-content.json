@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-12-02",
   "priority": "normal",
   "source": {
     "title": "From AI Awareness to Effective Board Oversight (V. Ratna Saripalli, Anirma Gupta, J. Dianne Keen-Kim, Tamara Sniffen, Karen Matthys; Stanford GSB Working Paper, SSRN 7501498, written 08.09.2026, posted 25.09.2026) + Stanford GSB Insights «AI Has Entered the Boardroom. Who's Overseeing It?» (Sachin Waikar, 10.11.2026)",

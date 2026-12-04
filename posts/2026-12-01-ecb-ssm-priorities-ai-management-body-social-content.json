@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-12-01",
   "priority": "normal",
   "source": {
     "title": "ECB Banking Supervision: Supervisory priorities 2027-29 (19 November 2026) + Dear CEO letter SSM-2026-0301 'Addressing AI-enabled cybersecurity threats' (7 July 2026)",

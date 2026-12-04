@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-12-04",
   "priority": "normal",
   "source": {
     "title": "Effective practices: Cyber risk and resilience management relating to artificial intelligence (AI) (Prudential Regulation Authority, Financial Conduct Authority, Bank of England; 19 November 2026) + CP17/26 and GC26/9 «Cyber risk and resilience management» (19.11.2026)",

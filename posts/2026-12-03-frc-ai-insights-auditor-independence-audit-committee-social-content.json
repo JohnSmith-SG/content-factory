@@ -1,6 +1,7 @@
 {
   "schema_version": "social-content/v1",
-  "status": "approved",
+  "status": "published",
+  "published_at": "2026-12-03",
   "priority": "normal",
   "source": {
     "title": "Ethics & Technology: Ethical considerations relating to the provision of insights obtained through the use of technology to an audited entity (Financial Reporting Council, November 2026) + новость FRC «New guidance supports auditor independence when using technology, including AI», 16.11.2026",
